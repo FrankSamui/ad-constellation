@@ -10,9 +10,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /opt/ad-constellation
-COPY requirements-report.txt .
-RUN pip install --no-cache-dir torch==2.12.0 --index-url https://download.pytorch.org/whl/cpu \
-    && pip install --no-cache-dir -r requirements-report.txt
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY report_cli.py .
 COPY core core
@@ -27,4 +26,3 @@ COPY resources/logo resources/logo
 COPY model model
 
 ENTRYPOINT ["python", "/opt/ad-constellation/report_cli.py"]
-

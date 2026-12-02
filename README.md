@@ -32,6 +32,21 @@ docker run --rm --user "$(id -u):$(id -g)" \
 
 Prepare the same input triplet and workbook used by the Windows application. By default, the command uses the included pMCI/sMCI GAT-1024 bundle and writes one English PDF with three rendered views. Use `--help` to see options for other models and explanation precision.
 
+## Build from source
+
+Build the headless Linux image from the repository root with `docker build -f Dockerfile.report -t ad-constellation-report:2.1 .`.
+
+For Windows, install 64-bit Python 3.11 and Inno Setup 6. Download the Windows embeddable package for the same Python version and the x64 Visual C++ Redistributable. Install the dependencies from the repository root. [Python on Windows](https://docs.python.org/3.11/using/windows.html) and [Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+
+```powershell
+python -m pip install -r requirements.txt
+python package_windows.py --build build/windows --output release --version 2.1.1 `
+  --python-embed path/to/python-embed-amd64.zip --vc-redist path/to/VC_redist.x64.exe `
+  --iscc "C:/Program Files (x86)/Inno Setup 6/ISCC.exe"
+```
+
+Use a fresh build directory when changing Python or its dependencies. The installer is written to the specified output directory.
+
 ## Training
 
 The standalone training entry point reproduces the pMCI/sMCI classifier and its constellation model. See the [training and inference guide](train/README.md) for the workbook schema, expected NIfTI grid and command-line examples. Obtain training data under the applicable ADNI data-use terms.
@@ -39,4 +54,3 @@ The standalone training entry point reproduces the pMCI/sMCI classifier and its 
 ## Related software
 
 [AD Constellation Nexus](https://github.com/FrankSamui/ad-constellation-nexus) provides a web interface for managing MRI examinations, clinical records, predictions and reports.
-

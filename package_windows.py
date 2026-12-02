@@ -14,11 +14,6 @@ from packaging.requirements import Requirement
 from packaging.utils import canonicalize_name
 
 
-DESKTOP_DEPENDENCIES = (
-    'numpy', 'pandas', 'scipy', 'statsmodels', 'scikit-learn', 'torch',
-    'torch-geometric', 'reportlab', 'nibabel', 'pydicom', 'PyQt5',
-    'SimpleITK', 'requests', 'openpyxl', 'vtk',
-)
 APP_FILES = ('main.py', 'README.md')
 APP_DIRECTORIES = (
     'app', 'core', 'data', 'explain', 'model_runtime', 'services', 'ui',
@@ -26,8 +21,16 @@ APP_DIRECTORIES = (
 )
 
 
-def stage_dependencies(target: Path) -> None:
-    pending = list(DESKTOP_DEPENDENCIES)
+def stage_dependencies(requirements_file: Path, target: Path) -> None:
+    pending = []
+    for line in requirements_file.read_text(encoding='utf-8').splitlines():
+        line = line.strip()
+        if not line or line.startswith(('#', '--')):
+            continue
+        requirement = Requirement(line)
+        if requirement.marker is not None and not requirement.marker.evaluate():
+            continue
+        pending.append(requirement.name)
     staged = set()
     while pending:
         name = pending.pop()
@@ -53,7 +56,7 @@ def stage_dependencies(target: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source', type=Path, required=True)
+    parser.add_argument('--source', type=Path, default=Path(__file__).resolve().parent)
     parser.add_argument('--build', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--python-embed', type=Path, required=True)
@@ -75,7 +78,7 @@ def main() -> None:
             archive.extractall(runtime)
         pth = next(runtime.glob('python*._pth'))
         pth.write_text(pth.read_text().splitlines()[0] + '\n.\nLib/site-packages\n..\nimport site\n', encoding='ascii')
-        stage_dependencies(runtime / 'Lib' / 'site-packages')
+        stage_dependencies(source / 'requirements.txt', runtime / 'Lib' / 'site-packages')
 
     for filename in APP_FILES:
         shutil.copyfile(source / filename, build / filename)
