@@ -1,0 +1,33 @@
+{
+  "model_key": "gcn_512",
+  "combo_key": "agg_3__dist_16",
+  "granularity": 3,
+  "distance_limit": 16.0,
+  "selected_model_family": "mlp",
+  "selected_family_variant": "mlp",
+  "selected_hyperparameters": {
+    "hidden_layer_sizes": [
+      64
+    ],
+    "alpha": 0.0001,
+    "activation": "relu",
+    "learning_rate_init": 0.001,
+    "max_iter": 300,
+    "early_stopping": true,
+    "n_iter_no_change": 15
+  },
+  "val_auc_mean": 0.8197347750666437,
+  "val_auc_std": 0.07554384567842456,
+  "val_acc_mean": 0.739718493562744,
+  "val_acc_std": 0.05039742502034749,
+  "test_auc": 0.9192400644468315,
+  "test_acc": 0.8816326530612245,
+  "positive_label": "1",
+  "negative_label": "0",
+  "classification_threshold": 0.5,
+  "cpu_parallelism": {
+    "cpu_count": 128,
+    "combo_parallel_jobs": 35,
+    "estimator_threads_per_job": 3
+  }
+}

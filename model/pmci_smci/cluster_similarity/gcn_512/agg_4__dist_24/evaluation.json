@@ -1,0 +1,29 @@
+{
+  "model_key": "gcn_512",
+  "combo_key": "agg_4__dist_24",
+  "granularity": 4,
+  "distance_limit": 24.0,
+  "selected_model_family": "random_forest",
+  "selected_family_variant": "random_forest",
+  "selected_hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 8,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample"
+  },
+  "val_auc_mean": 0.8198879330429495,
+  "val_auc_std": 0.04511363982808393,
+  "val_acc_mean": 0.7482531610406378,
+  "val_acc_std": 0.05084220335455412,
+  "test_auc": 0.9275411505175633,
+  "test_acc": 0.8831168831168831,
+  "positive_label": "1",
+  "negative_label": "0",
+  "classification_threshold": 0.5,
+  "cpu_parallelism": {
+    "cpu_count": 128,
+    "combo_parallel_jobs": 35,
+    "estimator_threads_per_job": 3
+  }
+}

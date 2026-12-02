@@ -1,0 +1,103 @@
+{
+  "feature_names": [
+    "node_count",
+    "family_density",
+    "mean_abs_score",
+    "sign_balance",
+    "mean_edge_weight",
+    "center_x",
+    "center_y",
+    "center_z"
+  ],
+  "features": {
+    "node_count": {
+      "source": [
+        "record[\"node_count\"]",
+        "len(record[\"nodes\"])"
+      ],
+      "formula": "float(record[\"node_count\"]) if present else float(len(nodes))",
+      "default": 0.0
+    },
+    "family_density": {
+      "source": [
+        "record[\"family_density\"]",
+        "record[\"edges\"]",
+        "record[\"nodes\"]"
+      ],
+      "formula": "float(record[\"family_density\"]) if present else edge_count / max(node_count * max(node_count - 1, 1) / 2.0, 1.0)",
+      "default": 0.0
+    },
+    "mean_abs_score": {
+      "source": [
+        "record[\"mean_abs_score\"]",
+        "record[\"nodes\"][*][\"score_abs\"]"
+      ],
+      "formula": "float(record[\"mean_abs_score\"]) if present else mean(node.score_abs)",
+      "default": 0.0
+    },
+    "sign_balance": {
+      "source": [
+        "record[\"mean_signed_score\"]",
+        "record[\"mean_abs_score\"]",
+        "record[\"nodes\"][*][\"score_signed\"]",
+        "record[\"nodes\"][*][\"score_abs\"]"
+      ],
+      "formula": "mean_signed_score / max(mean_abs_score, 1e-6)",
+      "default": 0.0
+    },
+    "mean_edge_weight": {
+      "source": [
+        "record[\"edges\"][*][\"family_weight\"]"
+      ],
+      "formula": "mean(edge.family_weight) if edges exist else 0.0",
+      "default": 0.0
+    },
+    "center_x": {
+      "source": [
+        "record[\"center\"][0]",
+        "mean(record[\"nodes\"][*][\"coord\"][0])"
+      ],
+      "formula": "float(center[0]) if present else mean(node.coord[0])",
+      "default": 0.0
+    },
+    "center_y": {
+      "source": [
+        "record[\"center\"][1]",
+        "mean(record[\"nodes\"][*][\"coord\"][1])"
+      ],
+      "formula": "float(center[1]) if present else mean(node.coord[1])",
+      "default": 0.0
+    },
+    "center_z": {
+      "source": [
+        "record[\"center\"][2]",
+        "mean(record[\"nodes\"][*][\"coord\"][2])"
+      ],
+      "formula": "float(center[2]) if present else mean(node.coord[2])",
+      "default": 0.0
+    }
+  },
+  "input_required_columns": [
+    "subject",
+    "split",
+    "class_label",
+    "cluster_index",
+    "node_count",
+    "family_density",
+    "mean_abs_score",
+    "sign_balance",
+    "mean_edge_weight",
+    "center_x",
+    "center_y",
+    "center_z"
+  ],
+  "input_optional_columns_used_as_fallbacks": [
+    "nodes",
+    "edges",
+    "center",
+    "mean_signed_score",
+    "mean_abs_score",
+    "family_density",
+    "node_count"
+  ]
+}

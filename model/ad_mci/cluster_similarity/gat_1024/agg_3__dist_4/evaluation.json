@@ -1,0 +1,29 @@
+{
+  "model_key": "gat_1024",
+  "combo_key": "agg_3__dist_4",
+  "granularity": 3,
+  "distance_limit": 4.0,
+  "selected_model_family": "random_forest",
+  "selected_family_variant": "random_forest",
+  "selected_hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 8,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample"
+  },
+  "val_auc_mean": 0.8231123995390573,
+  "val_auc_std": 0.016164141763442334,
+  "val_acc_mean": 0.7343131901778261,
+  "val_acc_std": 0.01343386348118709,
+  "test_auc": 0.8150307836772154,
+  "test_acc": 0.7187017001545595,
+  "positive_label": "1",
+  "negative_label": "0",
+  "classification_threshold": 0.5,
+  "cpu_parallelism": {
+    "cpu_count": 96,
+    "combo_parallel_jobs": 35,
+    "estimator_threads_per_job": 2
+  }
+}

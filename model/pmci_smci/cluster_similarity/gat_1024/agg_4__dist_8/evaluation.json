@@ -1,0 +1,26 @@
+{
+  "model_key": "gat_1024",
+  "combo_key": "agg_4__dist_8",
+  "granularity": 4,
+  "distance_limit": 8.0,
+  "selected_model_family": "svm",
+  "selected_family_variant": "svm_linear",
+  "selected_hyperparameters": {
+    "kernel": "linear",
+    "C": 4.0
+  },
+  "val_auc_mean": 0.8275742625519329,
+  "val_auc_std": 0.037046390584558476,
+  "val_acc_mean": 0.7497231450719823,
+  "val_acc_std": 0.03011922211454455,
+  "test_auc": 0.7843137254901961,
+  "test_acc": 0.7312775330396476,
+  "positive_label": "1",
+  "negative_label": "0",
+  "classification_threshold": 0.5,
+  "cpu_parallelism": {
+    "cpu_count": 128,
+    "combo_parallel_jobs": 35,
+    "estimator_threads_per_job": 3
+  }
+}

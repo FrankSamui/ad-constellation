@@ -1,0 +1,38 @@
+{
+  "graph_encoder_type": "gcn",
+  "experiment_name": "gcn_roi_dist_topk512",
+  "graph_hidden_dim": 16,
+  "graph_heads": 1,
+  "graph_output_dim": 32,
+  "tab_hidden_dims": [
+    64
+  ],
+  "tab_output_dim": 64,
+  "gate_hidden_dim": 32,
+  "classifier_hidden_dim": 16,
+  "dropout_tab": 0.2,
+  "dropout_graph": 0.1,
+  "dropout_cls": 0.1,
+  "activation": "elu",
+  "cross_gate_scale_init": 0.5,
+  "fusion_type": "concat_mlp",
+  "fusion_mlp_hidden_dims": [
+    64,
+    32
+  ],
+  "use_spatial_edge_enhancement": true,
+  "spatial_lambda_max": 0.3,
+  "spatial_lambda_init": 0.05,
+  "spatial_gate_hidden_dims": [
+    8
+  ],
+  "spatial_gate_use_layernorm": false,
+  "spatial_edge_mode": "roi_multiply_dist",
+  "expected_nii_shape": [
+    169,
+    205,
+    169
+  ],
+  "num_tab_features": 137,
+  "graph_input_dim": 1
+}

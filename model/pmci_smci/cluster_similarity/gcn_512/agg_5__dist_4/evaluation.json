@@ -1,0 +1,26 @@
+{
+  "model_key": "gcn_512",
+  "combo_key": "agg_5__dist_4",
+  "granularity": 5,
+  "distance_limit": 4.0,
+  "selected_model_family": "svm",
+  "selected_family_variant": "svm_linear",
+  "selected_hyperparameters": {
+    "kernel": "linear",
+    "C": 4.0
+  },
+  "val_auc_mean": 0.8225926246009322,
+  "val_auc_std": 0.03341261866246238,
+  "val_acc_mean": 0.7744647833379558,
+  "val_acc_std": 0.0337004652809484,
+  "test_auc": 0.9096831955922865,
+  "test_acc": 0.8782287822878229,
+  "positive_label": "1",
+  "negative_label": "0",
+  "classification_threshold": 0.5,
+  "cpu_parallelism": {
+    "cpu_count": 128,
+    "combo_parallel_jobs": 35,
+    "estimator_threads_per_job": 3
+  }
+}

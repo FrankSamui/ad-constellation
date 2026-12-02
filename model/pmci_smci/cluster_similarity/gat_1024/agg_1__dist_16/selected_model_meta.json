@@ -1,0 +1,17 @@
+{
+  "classification_threshold": 0.5,
+  "feature_names": [
+    "node_count",
+    "family_density",
+    "mean_abs_score",
+    "sign_balance",
+    "mean_edge_weight",
+    "center_x",
+    "center_y",
+    "center_z"
+  ],
+  "negative_label": "0",
+  "positive_label": "1",
+  "selected_model_family": "svm",
+  "selected_family_variant": "svm_linear"
+}

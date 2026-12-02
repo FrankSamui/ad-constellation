@@ -1,0 +1,30 @@
+FROM python:3.12-slim-bookworm
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    VTK_DEFAULT_OPENGL_WINDOW=vtkEGLRenderWindow \
+    LIBGL_ALWAYS_SOFTWARE=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libegl1 libgl1 libgl1-mesa-dri libgomp1 libx11-6 libxext6 \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /opt/ad-constellation
+COPY requirements-report.txt .
+RUN pip install --no-cache-dir torch==2.12.0 --index-url https://download.pytorch.org/whl/cpu \
+    && pip install --no-cache-dir -r requirements-report.txt
+
+COPY report_cli.py .
+COPY core core
+COPY data data
+COPY explain explain
+COPY model_runtime model_runtime
+COPY services services
+COPY ui ui
+COPY utils utils
+COPY visualization visualization
+COPY resources/logo resources/logo
+COPY model model
+
+ENTRYPOINT ["python", "/opt/ad-constellation/report_cli.py"]
+

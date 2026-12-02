@@ -1,0 +1,1276 @@
+{
+  "version": "v1.7.2",
+  "generated_by": "v172.export.generate_roi_feature_map",
+  "feature_count": 141,
+  "features": [
+    {
+      "feature_name": "vol_rel_WMH",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "surf_TSA",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "vol_TIV",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "vol_rel_csf",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "vol_rel_gm",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "vol_rel_wm",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_1",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_2",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_1",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_2",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_3",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_4",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_5",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_6",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_7",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_8",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_inner3_9",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_outer2_1",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_outer2_2",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_outer2_3",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_outer2_4",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_outer2_5",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "dist_thickness_kmeans_outer2_6",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VgmlSupFroG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 21,
+      "roi_name": "lSupFroG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrSupFroG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 22,
+      "roi_name": "rSupFroG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlMidFroG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 23,
+      "roi_name": "lMidFroG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrMidFroG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 24,
+      "roi_name": "rMidFroG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlInfFroG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 25,
+      "roi_name": "lInfFroG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrInfFroG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 26,
+      "roi_name": "rInfFroG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlPrcG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 27,
+      "roi_name": "lPrcG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrPrcG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 28,
+      "roi_name": "rPrcG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlMidOrbG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 29,
+      "roi_name": "lMidOrbG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrMidOrbG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 30,
+      "roi_name": "rMidOrbG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlLatOrbG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 31,
+      "roi_name": "lLatOrbG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrLatOrbG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 32,
+      "roi_name": "rLatOrbG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlRecG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 33,
+      "roi_name": "lRecG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrRecG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 34,
+      "roi_name": "rRecG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlPoCG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 41,
+      "roi_name": "lPoCG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrPoCG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 42,
+      "roi_name": "rPoCG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlSupParG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 43,
+      "roi_name": "lSupParG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrSupParG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 44,
+      "roi_name": "rSupParG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlSupMarG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 45,
+      "roi_name": "lSupMarG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrSupMarG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 46,
+      "roi_name": "rSupMarG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlAngG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 47,
+      "roi_name": "lAngG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrAngG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 48,
+      "roi_name": "rAngG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlPCu",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 49,
+      "roi_name": "lPCu",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrPCu",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 50,
+      "roi_name": "rPCu",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlSupOccG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 61,
+      "roi_name": "lSupOccG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrSupOccG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 62,
+      "roi_name": "rSupOccG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlMidOccG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 63,
+      "roi_name": "lMidOccG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrMidOccG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 64,
+      "roi_name": "rMidOccG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlInfOccG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 65,
+      "roi_name": "lInfOccG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrInfOccG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 66,
+      "roi_name": "rInfOccG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlCun",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 67,
+      "roi_name": "lCun",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrCun",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 68,
+      "roi_name": "rCun",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlSupTemG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 81,
+      "roi_name": "lSupTemG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrSupTemG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 82,
+      "roi_name": "rSupTemG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlMidTemG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 83,
+      "roi_name": "lMidTemG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrMidTemG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 84,
+      "roi_name": "rMidTemG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlInfTemG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 85,
+      "roi_name": "lInfTemG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrInfTemG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 86,
+      "roi_name": "rInfTemG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlParHipG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 87,
+      "roi_name": "lParHipG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrParHipG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 88,
+      "roi_name": "rParHipG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlLinG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 89,
+      "roi_name": "lLinG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrLinG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 90,
+      "roi_name": "rLinG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlFusG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 91,
+      "roi_name": "lFusG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrFusG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 92,
+      "roi_name": "rFusG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlIns",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 101,
+      "roi_name": "lIns",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrIns",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 102,
+      "roi_name": "rIns",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlCinG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 121,
+      "roi_name": "lCinG",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrCinG",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 122,
+      "roi_name": "rCinG",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlCau",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 161,
+      "roi_name": "lCau",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrCau",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 162,
+      "roi_name": "rCau",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlPut",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 163,
+      "roi_name": "lPut",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrPut",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 164,
+      "roi_name": "rPut",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmlHip",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 165,
+      "roi_name": "lHip",
+      "side": "left"
+    },
+    {
+      "feature_name": "VgmrHip",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 166,
+      "roi_name": "rHip",
+      "side": "right"
+    },
+    {
+      "feature_name": "VgmbCBeL",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 181,
+      "roi_name": "bCBeL",
+      "side": "bilateral"
+    },
+    {
+      "feature_name": "VgmbBst",
+      "source_stream": "tabular",
+      "prompt_category": "roi_volume",
+      "tissue_type": "gray_matter",
+      "roi_id": 182,
+      "roi_name": "bBst",
+      "side": "bilateral"
+    },
+    {
+      "feature_name": "VwmlSupFroG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrSupFroG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlMidFroG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrMidFroG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlInfFroG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrInfFroG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlPrcG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrPrcG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlMidOrbG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrMidOrbG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlLatOrbG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrLatOrbG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlRecG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrRecG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlPoCG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrPoCG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlSupParG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrSupParG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlSupMarG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrSupMarG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlAngG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrAngG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlPCu",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrPCu",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlSupOccG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrSupOccG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlMidOccG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrMidOccG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlInfOccG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrInfOccG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlCun",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrCun",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlSupTemG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrSupTemG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlMidTemG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrMidTemG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlInfTemG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrInfTemG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlParHipG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrParHipG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlLinG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrLinG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlFusG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrFusG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlIns",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrIns",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlCinG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrCinG",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlCau",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrCau",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlPut",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrPut",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmlHip",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmrHip",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmbCBeL",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "VwmbBst",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "sex",
+      "source_stream": "tabular",
+      "prompt_category": "demographic",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "education",
+      "source_stream": "tabular",
+      "prompt_category": "demographic",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "age",
+      "source_stream": "tabular",
+      "prompt_category": "demographic",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "mri_field_str",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "ptau_csf",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    },
+    {
+      "feature_name": "ptau/ab42_csf",
+      "source_stream": "tabular",
+      "prompt_category": "clinical",
+      "tissue_type": "tabular",
+      "roi_id": null,
+      "roi_name": null,
+      "side": "unknown"
+    }
+  ]
+}

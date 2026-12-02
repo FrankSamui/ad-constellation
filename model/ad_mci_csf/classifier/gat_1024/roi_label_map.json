@@ -1,0 +1,286 @@
+{
+  "version": "v1.7.2",
+  "generated_by": "v172.export.generate_roi_label_map",
+  "labels": [
+    {
+      "roi_id": 21,
+      "roi_name": "lSupFroG",
+      "side": "left"
+    },
+    {
+      "roi_id": 22,
+      "roi_name": "rSupFroG",
+      "side": "right"
+    },
+    {
+      "roi_id": 23,
+      "roi_name": "lMidFroG",
+      "side": "left"
+    },
+    {
+      "roi_id": 24,
+      "roi_name": "rMidFroG",
+      "side": "right"
+    },
+    {
+      "roi_id": 25,
+      "roi_name": "lInfFroG",
+      "side": "left"
+    },
+    {
+      "roi_id": 26,
+      "roi_name": "rInfFroG",
+      "side": "right"
+    },
+    {
+      "roi_id": 27,
+      "roi_name": "lPrcG",
+      "side": "left"
+    },
+    {
+      "roi_id": 28,
+      "roi_name": "rPrcG",
+      "side": "right"
+    },
+    {
+      "roi_id": 29,
+      "roi_name": "lMidOrbG",
+      "side": "left"
+    },
+    {
+      "roi_id": 30,
+      "roi_name": "rMidOrbG",
+      "side": "right"
+    },
+    {
+      "roi_id": 31,
+      "roi_name": "lLatOrbG",
+      "side": "left"
+    },
+    {
+      "roi_id": 32,
+      "roi_name": "rLatOrbG",
+      "side": "right"
+    },
+    {
+      "roi_id": 33,
+      "roi_name": "lRecG",
+      "side": "left"
+    },
+    {
+      "roi_id": 34,
+      "roi_name": "rRecG",
+      "side": "right"
+    },
+    {
+      "roi_id": 41,
+      "roi_name": "lPoCG",
+      "side": "left"
+    },
+    {
+      "roi_id": 42,
+      "roi_name": "rPoCG",
+      "side": "right"
+    },
+    {
+      "roi_id": 43,
+      "roi_name": "lSupParG",
+      "side": "left"
+    },
+    {
+      "roi_id": 44,
+      "roi_name": "rSupParG",
+      "side": "right"
+    },
+    {
+      "roi_id": 45,
+      "roi_name": "lSupMarG",
+      "side": "left"
+    },
+    {
+      "roi_id": 46,
+      "roi_name": "rSupMarG",
+      "side": "right"
+    },
+    {
+      "roi_id": 47,
+      "roi_name": "lAngG",
+      "side": "left"
+    },
+    {
+      "roi_id": 48,
+      "roi_name": "rAngG",
+      "side": "right"
+    },
+    {
+      "roi_id": 49,
+      "roi_name": "lPCu",
+      "side": "left"
+    },
+    {
+      "roi_id": 50,
+      "roi_name": "rPCu",
+      "side": "right"
+    },
+    {
+      "roi_id": 61,
+      "roi_name": "lSupOccG",
+      "side": "left"
+    },
+    {
+      "roi_id": 62,
+      "roi_name": "rSupOccG",
+      "side": "right"
+    },
+    {
+      "roi_id": 63,
+      "roi_name": "lMidOccG",
+      "side": "left"
+    },
+    {
+      "roi_id": 64,
+      "roi_name": "rMidOccG",
+      "side": "right"
+    },
+    {
+      "roi_id": 65,
+      "roi_name": "lInfOccG",
+      "side": "left"
+    },
+    {
+      "roi_id": 66,
+      "roi_name": "rInfOccG",
+      "side": "right"
+    },
+    {
+      "roi_id": 67,
+      "roi_name": "lCun",
+      "side": "left"
+    },
+    {
+      "roi_id": 68,
+      "roi_name": "rCun",
+      "side": "right"
+    },
+    {
+      "roi_id": 81,
+      "roi_name": "lSupTemG",
+      "side": "left"
+    },
+    {
+      "roi_id": 82,
+      "roi_name": "rSupTemG",
+      "side": "right"
+    },
+    {
+      "roi_id": 83,
+      "roi_name": "lMidTemG",
+      "side": "left"
+    },
+    {
+      "roi_id": 84,
+      "roi_name": "rMidTemG",
+      "side": "right"
+    },
+    {
+      "roi_id": 85,
+      "roi_name": "lInfTemG",
+      "side": "left"
+    },
+    {
+      "roi_id": 86,
+      "roi_name": "rInfTemG",
+      "side": "right"
+    },
+    {
+      "roi_id": 87,
+      "roi_name": "lParHipG",
+      "side": "left"
+    },
+    {
+      "roi_id": 88,
+      "roi_name": "rParHipG",
+      "side": "right"
+    },
+    {
+      "roi_id": 89,
+      "roi_name": "lLinG",
+      "side": "left"
+    },
+    {
+      "roi_id": 90,
+      "roi_name": "rLinG",
+      "side": "right"
+    },
+    {
+      "roi_id": 91,
+      "roi_name": "lFusG",
+      "side": "left"
+    },
+    {
+      "roi_id": 92,
+      "roi_name": "rFusG",
+      "side": "right"
+    },
+    {
+      "roi_id": 101,
+      "roi_name": "lIns",
+      "side": "left"
+    },
+    {
+      "roi_id": 102,
+      "roi_name": "rIns",
+      "side": "right"
+    },
+    {
+      "roi_id": 121,
+      "roi_name": "lCinG",
+      "side": "left"
+    },
+    {
+      "roi_id": 122,
+      "roi_name": "rCinG",
+      "side": "right"
+    },
+    {
+      "roi_id": 161,
+      "roi_name": "lCau",
+      "side": "left"
+    },
+    {
+      "roi_id": 162,
+      "roi_name": "rCau",
+      "side": "right"
+    },
+    {
+      "roi_id": 163,
+      "roi_name": "lPut",
+      "side": "left"
+    },
+    {
+      "roi_id": 164,
+      "roi_name": "rPut",
+      "side": "right"
+    },
+    {
+      "roi_id": 165,
+      "roi_name": "lHip",
+      "side": "left"
+    },
+    {
+      "roi_id": 166,
+      "roi_name": "rHip",
+      "side": "right"
+    },
+    {
+      "roi_id": 181,
+      "roi_name": "bCBeL",
+      "side": "bilateral"
+    },
+    {
+      "roi_id": 182,
+      "roi_name": "bBst",
+      "side": "bilateral"
+    }
+  ]
+}
