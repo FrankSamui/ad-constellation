@@ -4,7 +4,7 @@ AD Constellation analyzes CAT12-processed structural MRI and tabular features wi
 
 ## Windows desktop
 
-1. Download `AD_Constellation_v2_1_Setup.exe` from [GitHub Releases](https://github.com/FrankSamui/ad-constellation/releases).
+1. Download the Windows x64 setup file from [GitHub Releases](https://github.com/FrankSamui/ad-constellation/releases).
 2. Run the installer and start **AD Constellation** from the Start menu.
 3. Prepare one original T1-weighted NIfTI, the associated CAT12 modulated gray matter image and the deformation field. Keep all three files together. For example, use `case001.nii`, `mwp1case001.nii` and `y_case001.nii`.
 4. Prepare an XLSX workbook with a `subject` column and one matching row per case. The row for the example must use `case001`. Use the model's `classifier/<model-key>/feature_columns.json` for the required numeric fields.

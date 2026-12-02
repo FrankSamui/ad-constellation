@@ -1,3 +1,3 @@
 """Application version metadata."""
 
-APP_VERSION = 'v2_1_draft4_v1_fix6'
+APP_VERSION = '2.1.1'

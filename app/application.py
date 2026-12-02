@@ -31,7 +31,10 @@ def _system_interface_language() -> str:
     return LANGUAGE_ZH_CN if QLocale.system().language() == QLocale.Chinese else DEFAULT_LANGUAGE
 
 
-def main(startup_complete_callback: Callable[[], None] | None = None) -> int:
+def main(
+    startup_complete_callback: Callable[[], None] | None = None,
+    startup_progress_callback: Callable[[int, str, str], None] | None = None,
+) -> int:
     """Create the Qt application and start the main event loop."""
     if hasattr(Qt, 'AA_DisableWindowContextHelpButton'):
         QApplication.setAttribute(Qt.AA_DisableWindowContextHelpButton, True)
@@ -44,14 +47,22 @@ def main(startup_complete_callback: Callable[[], None] | None = None) -> int:
     if APP_PATHS.app_icon_path is not None:
         app.setWindowIcon(QIcon(str(APP_PATHS.app_icon_path)))
 
-    configure_vtk_runtime()
     language = _system_interface_language()
+
+    def report_progress(percent: int, stage: str) -> None:
+        if startup_progress_callback is not None:
+            startup_progress_callback(percent, stage, language)
+
     try:
-        language = AppSettings().load_language()
+        settings = AppSettings()
+        language = settings.load_language()
         install_qt_translation(app, language)
+        report_progress(75, 'startup_preparing_viewer')
+        configure_vtk_runtime()
         from ui.main_window import MainWindow
 
-        window = MainWindow()
+        report_progress(88, 'startup_building_window')
+        window = MainWindow(app_settings=settings)
     except AppSettingsError as exc:
         if startup_complete_callback is not None:
             startup_complete_callback()
@@ -73,6 +84,7 @@ def main(startup_complete_callback: Callable[[], None] | None = None) -> int:
     app.processEvents()
     window.apply_initial_splitter_sizes()
     app.processEvents()
+    report_progress(100, 'startup_ready')
     if startup_complete_callback is not None:
         startup_complete_callback()
     return app.exec_()

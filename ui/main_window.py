@@ -10,6 +10,8 @@ import re
 import tempfile
 import time
 from datetime import datetime
+from functools import cached_property
+from typing import TYPE_CHECKING
 from pathlib import Path
 from html import escape
 
@@ -46,11 +48,9 @@ from core.config import UI_DEFAULTS
 from model_runtime.runtime_bundle import RuntimeBundleLoader
 from visualization.render_presets import get_color_preset_names
 from services.case_loader import CaseLoaderService
-from services.explanation_service import ExplanationResult, ExplanationService
 from services.inference_service import InferenceService
 from services.cluster_similarity_service import ClusterSimilarityService
 from services.cat12_preprocessing_service import Cat12RunResult
-from services.cat12_xml_to_xlsx_service import convert_cat12_xml_to_xlsx
 from services.patient_report_service import PatientReportPayload, ReportAttributionItem
 from services.report_render_process import ReportRenderJob, ReportVolumeSnapshot, run_report_render_job
 from services.cat12_download_service import Cat12DownloadResult, Cat12DownloadService
@@ -82,6 +82,10 @@ from utils.classification_targets import (
     map_binary_label_to_target,
     normalize_classification_target,
 )
+
+
+if TYPE_CHECKING:
+    from services.explanation_service import ExplanationResult, ExplanationService
 
 
 class ControlledProgressDialog(QProgressDialog):
@@ -222,20 +226,25 @@ class MainWindow(QMainWindow):
         else:
             self._translator = Translator(value)
 
-    def __init__(self) -> None:
+    @cached_property
+    def explanation_service(self) -> ExplanationService:
+        from services.explanation_service import ExplanationService
+
+        return ExplanationService()
+
+    def __init__(self, *, app_settings: AppSettings | None = None) -> None:
         super().__init__()
         self.native_volume_data = VolumeData()
         self.gm_volume_data = VolumeData()
         self.viewer = None
         self.case_loader = CaseLoaderService()
-        self.app_settings = AppSettings()
+        self.app_settings = app_settings if app_settings is not None else AppSettings()
         self.language = self._load_language()
         self.path_defaults = self._load_path_defaults()
         self.model_path = self._default_model_path()
         self.cluster_similarity_root = RuntimeBundleLoader.suggest_cluster_similarity_root(self.model_path)
         self.bundle_loader = RuntimeBundleLoader(model_path=self.model_path, model_key=UI_DEFAULTS.default_model_key)
         self.inference_service = InferenceService(self.bundle_loader)
-        self.explanation_service = ExplanationService()
         self.cluster_similarity_service = ClusterSimilarityService(self.cluster_similarity_root)
         self.roi_overlay = ROIOverlayController()
         self.constellation_overlay = ConstellationOverlayController(language=self.language)
@@ -3018,6 +3027,8 @@ class MainWindow(QMainWindow):
             return
 
         try:
+            from services.cat12_xml_to_xlsx_service import convert_cat12_xml_to_xlsx
+
             result = convert_cat12_xml_to_xlsx(report_xml_path, roi_xml_path, covariate_path)
         except Exception as exc:
             QMessageBox.critical(

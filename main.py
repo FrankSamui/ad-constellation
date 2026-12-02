@@ -2,18 +2,13 @@
 
 from __future__ import annotations
 
+import json
 import multiprocessing
 import os
 import subprocess
 import sys
 import tempfile
-import uuid
 from pathlib import Path
-
-# PyTorch must be imported by the primary process before the Qt/VTK runtime is
-# initialized so that its dependent DLL search paths are established correctly.
-if '--splash-process' not in sys.argv:
-    import torch  # noqa: F401
 
 
 def _start_splash_subprocess(stop_file: Path) -> subprocess.Popen | None:
@@ -37,41 +32,49 @@ def _start_splash_subprocess(stop_file: Path) -> subprocess.Popen | None:
 
 
 def _application_main() -> int:
-    """Start the desktop application and close the splash when it is ready."""
-    stop_file = Path(tempfile.gettempdir()) / f'ad_constellation_splash_{os.getpid()}_{uuid.uuid4().hex}.stop'
-    try:
-        stop_file.unlink(missing_ok=True)
-    except OSError:
-        pass
-    splash_process = _start_splash_subprocess(stop_file)
+    """Show the splash while the application initializes."""
+    with tempfile.TemporaryDirectory(prefix=f'ad_constellation_{os.getpid()}_', ignore_cleanup_errors=True) as startup_dir:
+        stop_file = Path(startup_dir) / 'finished'
+        progress_file = Path(startup_dir) / 'progress.json'
+        draft = progress_file.with_suffix('.tmp')
 
-    def finish_splash() -> None:
-        try:
-            stop_file.touch(exist_ok=True)
-        except OSError:
-            pass
-
-    try:
-        from app.application import main
-
-        return int(main(startup_complete_callback=finish_splash))
-    finally:
-        finish_splash()
-        if splash_process is not None:
+        def update_progress(percent: int, stage: str, language: str = 'en') -> None:
             try:
-                splash_process.wait(timeout=2.0)
-            except Exception:
+                draft.write_text(json.dumps({'percent': percent, 'stage': stage, 'language': language}), encoding='utf-8')
+                draft.replace(progress_file)
+            except OSError:
                 pass
+
+        def finish_splash() -> None:
+            try:
+                stop_file.touch(exist_ok=True)
+            except OSError:
+                pass
+
+        update_progress(5, 'startup_loading_runtime')
+        splash_process = _start_splash_subprocess(stop_file)
         try:
-            stop_file.unlink(missing_ok=True)
-        except OSError:
-            pass
+            # On Windows, load PyTorch before Qt and VTK in the main process.
+            import torch  # noqa: F401
+
+            update_progress(65, 'startup_loading_interface')
+            from app.application import main
+
+            return int(main(startup_complete_callback=finish_splash, startup_progress_callback=update_progress))
+        finally:
+            finish_splash()
+            if splash_process is not None:
+                try:
+                    splash_process.wait(timeout=2.0)
+                except subprocess.TimeoutExpired:
+                    splash_process.terminate()
+                    splash_process.wait()
 
 
 if __name__ == '__main__':
     if '--splash-process' in sys.argv:
         flag_index = sys.argv.index('--splash-process')
-        stop_argument = sys.argv[flag_index + 1] if len(sys.argv) > flag_index + 1 else ''
+        stop_argument = sys.argv[flag_index + 1] if flag_index + 1 < len(sys.argv) else ''
         from app.splash_process import run_splash_process
 
         raise SystemExit(run_splash_process(stop_argument))

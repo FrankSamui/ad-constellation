@@ -1,9 +1,10 @@
 from __future__ import annotations
 
 from collections import Counter
-from typing import Iterable, List
+from typing import TYPE_CHECKING, Iterable, List
 
-import pandas as pd
+if TYPE_CHECKING:
+    import pandas as pd
 
 
 class ExcelValidationError(ValueError):
@@ -13,6 +14,8 @@ class ExcelValidationError(ValueError):
 
 def _normalize_header_name(value: object) -> str:
     """Return the canonical display name used for Excel header validation."""
+    import pandas as pd
+
     if pd.isna(value):
         return ''
     return str(value).strip()
@@ -20,6 +23,8 @@ def _normalize_header_name(value: object) -> str:
 
 def find_duplicate_excel_columns(file_path: str) -> List[str]:
     """Return duplicate header names from the first worksheet of an Excel file."""
+    import pandas as pd
+
     header_frame = pd.read_excel(file_path, header=None, nrows=1)
     if header_frame.empty:
         return []
@@ -36,6 +41,8 @@ def find_duplicate_excel_columns(file_path: str) -> List[str]:
 
 
 def load_excel_dataframe(file_path: str) -> pd.DataFrame:
+    import pandas as pd
+
     df = pd.read_excel(file_path)
     if 'subject' not in df.columns:
         raise ExcelValidationError('The Excel file is missing the subject column.')
@@ -65,6 +72,8 @@ def match_unique_subject_row(df: pd.DataFrame, subject: str) -> pd.Series:
 
 
 def reorder_feature_vector(row: pd.Series, feature_columns: List[str]) -> pd.DataFrame:
+    import pandas as pd
+
     require_columns(pd.DataFrame([row]), feature_columns)
     return pd.DataFrame([[row[col] for col in feature_columns]], columns=feature_columns)
 
@@ -72,6 +81,8 @@ def reorder_feature_vector(row: pd.Series, feature_columns: List[str]) -> pd.Dat
 
 def find_missing_feature_columns(row: pd.Series, feature_columns: Iterable[str]) -> List[str]:
     """Return required feature columns that are absent or not usable as numeric model inputs."""
+    import pandas as pd
+
     missing: List[str] = []
     for column_name in feature_columns:
         if column_name not in row.index:

@@ -15,7 +15,12 @@ LANGUAGE_NATIVE_NAMES = {
 }
 
 _TRANSLATIONS = {
-    LANGUAGE_EN: {'menu_file': 'File',
+    LANGUAGE_EN: {'startup_loading_runtime': 'Loading computation runtime',
+ 'startup_loading_interface': 'Loading desktop interface',
+ 'startup_preparing_viewer': 'Preparing the MRI viewer',
+ 'startup_building_window': 'Opening the main window',
+ 'startup_ready': 'Ready',
+ 'menu_file': 'File',
  'menu_view': 'View',
  'menu_preprocessing': 'Preprocessing',
  'menu_inference': 'Inference',
@@ -411,7 +416,12 @@ _TRANSLATIONS = {
                        '\n'
                        'The converted NIfTI was saved as:\n'
                        '{output_name}'},
-    LANGUAGE_ZH_CN: {'menu_file': '文件',
+    LANGUAGE_ZH_CN: {'startup_loading_runtime': '正在加载计算环境',
+ 'startup_loading_interface': '正在加载桌面界面',
+ 'startup_preparing_viewer': '正在初始化 MRI 查看器',
+ 'startup_building_window': '正在打开主窗口',
+ 'startup_ready': '启动完成',
+ 'menu_file': '文件',
  'menu_view': '视图',
  'menu_preprocessing': '预处理',
  'menu_inference': '推理',

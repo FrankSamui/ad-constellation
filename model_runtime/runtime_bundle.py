@@ -9,7 +9,6 @@ from typing import Any, Dict, List, Optional
 import numpy as np
 import torch
 
-from model_runtime.deploy_model import build_model_from_config
 from utils.app_paths import APP_PATHS
 from utils.torch_utils import get_device
 
@@ -272,6 +271,8 @@ class RuntimeBundleLoader:
                 raise ValueError('tab_scaler.pkl must provide a transform method.')
             if not hasattr(voxel_scaler, 'transform'):
                 raise ValueError('voxel_scaler.pkl must provide a transform method.')
+            from model_runtime.deploy_model import build_model_from_config
+
             model = build_model_from_config(model_config=model_config, num_tab_features=len(feature_columns))
             state_dict = self._load_torch_object(model_dir / 'best_model.pt', map_location=device)
             if not isinstance(state_dict, dict):

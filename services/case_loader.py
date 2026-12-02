@@ -3,10 +3,9 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Mapping
+from typing import TYPE_CHECKING, Mapping
 
 import numpy as np
-import pandas as pd
 
 from core.i18n import LocalizedError
 
@@ -17,6 +16,10 @@ from utils.nii_utils import (
     resolve_case_file_set,
     validate_same_grid,
 )
+
+
+if TYPE_CHECKING:
+    import pandas as pd
 
 
 @dataclass
